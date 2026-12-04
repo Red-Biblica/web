@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Red Bíblica</title>
+  <desc id="desc">Biblias, escuelas y recursos para explorar la Palabra con confianza.</desc>
+  <rect width="1200" height="630" fill="#f5f0e6"/>
+  <circle cx="1055" cy="94" r="210" fill="#efb08c" opacity=".55"/>
+  <circle cx="1085" cy="570" r="310" fill="#d96c3f"/>
+  <path d="M844 248c82 0 164 19 222 69v235c-58-50-140-69-222-69V248Z" fill="#f5f0e6"/>
+  <path d="M1288 248c-82 0-164 19-222 69v235c58-50 140-69 222-69V248Z" fill="#fffdf7"/>
+  <path d="M1066 317v235" stroke="#21352f" stroke-width="12" opacity=".35"/>
+  <rect x="72" y="70" width="72" height="72" rx="36" fill="#21352f"/>
+  <text x="108" y="114" text-anchor="middle" fill="#f5f0e6" font-family="Arial, sans-serif" font-size="20" font-weight="700">RB</text>
+  <text x="164" y="118" fill="#21352f" font-family="Georgia, serif" font-size="38" font-weight="700">Red Bíblica</text>
+  <text x="72" y="282" fill="#21352f" font-family="Georgia, serif" font-size="80">La Palabra,</text>
+  <text x="72" y="370" fill="#d96c3f" font-family="Georgia, serif" font-size="80" font-style="italic">más cerca.</text>
+  <text x="76" y="445" fill="#52645e" font-family="Arial, sans-serif" font-size="27">Biblias · Escuelas · Recursos</text>
+  <text x="76" y="524" fill="#21352f" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2">REDBIBLICA.ORG</text>
+</svg>

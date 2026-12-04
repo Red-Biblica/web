@@ -3,14 +3,94 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Red Bíblica reúne Biblias, escuelas y recursos digitales para ayudarte a leer, comprender y vivir la Palabra."
-    />
+    <title>Biblias en línea y escuelas bíblicas | Red Bíblica</title>
+    <meta name="description" content="Encuentra Biblias en línea, escuelas de formación y herramientas confiables para leer, estudiar y enseñar la Palabra de Dios en español." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Red Bíblica" />
+    <meta name="application-name" content="Red Bíblica" />
     <meta name="theme-color" content="#f4efe4" />
-    <title>Red Bíblica — Recursos para crecer en la Palabra</title>
+    <link rel="canonical" href="https://redbiblica.org/" />
+    <link rel="alternate" hreflang="es" href="https://redbiblica.org/" />
+    <link rel="alternate" hreflang="x-default" href="https://redbiblica.org/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="Red Bíblica" />
+    <meta property="og:title" content="Biblias en línea y escuelas bíblicas | Red Bíblica" />
+    <meta property="og:description" content="Un directorio confiable para encontrar Biblias, escuelas y recursos de estudio bíblico en español." />
+    <meta property="og:url" content="https://redbiblica.org/" />
+    <meta property="og:image" content="https://redbiblica.org/assets/red-biblica-social.png" />
+    <meta property="og:image:secure_url" content="https://redbiblica.org/assets/red-biblica-social.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Red Bíblica, recursos para explorar la Palabra con confianza" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Biblias en línea y escuelas bíblicas | Red Bíblica" />
+    <meta name="twitter:description" content="Biblias, escuelas y recursos confiables para leer, estudiar y enseñar la Palabra." />
+    <meta name="twitter:image" content="https://redbiblica.org/assets/red-biblica-social.png" />
+    <meta name="twitter:image:alt" content="Red Bíblica, recursos para explorar la Palabra con confianza" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://redbiblica.org/#organization",
+            "name": "Red Bíblica",
+            "url": "https://redbiblica.org/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://redbiblica.org/assets/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "email": "hola@redbiblica.org",
+            "description": "Directorio en español de Biblias, escuelas y recursos para el estudio de las Escrituras."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://redbiblica.org/#website",
+            "url": "https://redbiblica.org/",
+            "name": "Red Bíblica",
+            "inLanguage": "es",
+            "publisher": { "@id": "https://redbiblica.org/#organization" }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://redbiblica.org/#directory",
+            "url": "https://redbiblica.org/",
+            "name": "Directorio de Biblias en línea y escuelas bíblicas",
+            "description": "Selección de Biblias, escuelas y herramientas digitales para leer, estudiar y enseñar la Biblia.",
+            "inLanguage": "es",
+            "isPartOf": { "@id": "https://redbiblica.org/#website" },
+            "mainEntity": {
+              "@type": "ItemList",
+              "name": "Recursos bíblicos recomendados",
+              "numberOfItems": 8,
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "La Palabra Fiel", "url": "https://lapalabrafiel.org" },
+                { "@type": "ListItem", "position": 2, "name": "YouVersion", "url": "https://www.bible.com/es" },
+                { "@type": "ListItem", "position": 3, "name": "Bible Gateway", "url": "https://www.biblegateway.com/?language=es" },
+                { "@type": "ListItem", "position": 4, "name": "Biblia Vida", "url": "https://www.bibliavida.com" },
+                { "@type": "ListItem", "position": 5, "name": "STEP Bible", "url": "https://www.stepbible.org" },
+                { "@type": "ListItem", "position": 6, "name": "Discipulado CGV", "url": "https://discipuladocgv.org" },
+                { "@type": "ListItem", "position": 7, "name": "BibleProject", "url": "https://bibleproject.com/spanish/" },
+                { "@type": "ListItem", "position": 8, "name": "Coalición por el Evangelio", "url": "https://www.coalicionporelevangelio.org/cursos/" }
+              ]
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#directorio">Saltar al directorio</a>

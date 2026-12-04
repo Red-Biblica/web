@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Red Bíblica</title>
+  <rect width="512" height="512" rx="120" fill="#21352f"/>
+  <path d="M114 143c52 0 105 12 142 44v211c-37-32-90-44-142-44V143Z" fill="#f5f0e6"/>
+  <path d="M398 143c-52 0-105 12-142 44v211c37-32 90-44 142-44V143Z" fill="#fffdf7"/>
+  <path d="M256 187v211" stroke="#d96c3f" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="256" cy="116" r="28" fill="#efb08c"/>
+</svg>
