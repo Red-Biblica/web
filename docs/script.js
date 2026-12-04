@@ -24,6 +24,12 @@ function updateResources() {
     section.hidden = !section.querySelector(".resource-card:not([hidden])");
   });
 
+  document.querySelectorAll("[data-group-heading]").forEach((heading) => {
+    const section = heading.closest("[data-category-section]");
+    const group = heading.dataset.groupHeading;
+    heading.hidden = !section.querySelector(`.resource-card[data-resource-group="${group}"]:not([hidden])`);
+  });
+
   emptyState.classList.toggle("is-visible", visibleCount === 0);
 }
 

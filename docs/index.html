@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Biblias en línea y escuelas bíblicas | Red Bíblica</title>
-    <meta name="description" content="Encuentra versiones de la Biblia en español, manuscritos, escuelas y herramientas confiables para leer, estudiar y enseñar la Palabra de Dios." />
+    <meta name="description" content="Encuentra versiones de la Biblia en español, manuscritos, seminarios, escuelas y herramientas confiables para estudiar y enseñar la Palabra de Dios." />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="author" content="Red Bíblica" />
     <meta name="application-name" content="Red Bíblica" />
@@ -75,7 +75,7 @@
             "mainEntity": {
               "@type": "ItemList",
               "name": "Recursos bíblicos recomendados",
-              "numberOfItems": 18,
+              "numberOfItems": 23,
               "itemListElement": [
                 { "@type": "ListItem", "position": 1, "name": "La Palabra Fiel", "url": "https://lapalabrafiel.org" },
                 { "@type": "ListItem", "position": 2, "name": "YouVersion", "url": "https://www.bible.com/es" },
@@ -94,7 +94,12 @@
                 { "@type": "ListItem", "position": 15, "name": "Software Bíblico Logos", "url": "https://es.logos.com/" },
                 { "@type": "ListItem", "position": 16, "name": "Biblia Paralela", "url": "https://bibliaparalela.com/" },
                 { "@type": "ListItem", "position": 17, "name": "Biblia Todo", "url": "https://www.bibliatodo.com/" },
-                { "@type": "ListItem", "position": 18, "name": "Versiones de la Biblia en español", "url": "https://www.bible.com/es/languages/spa" }
+                { "@type": "ListItem", "position": 18, "name": "Versiones de la Biblia en español", "url": "https://www.bible.com/es/languages/spa" },
+                { "@type": "ListItem", "position": 19, "name": "SETECA", "url": "https://seteca.edu/" },
+                { "@type": "ListItem", "position": 20, "name": "Fundación Universitaria Seminario Bíblico de Colombia", "url": "https://www.unisbc.edu.co/" },
+                { "@type": "ListItem", "position": 21, "name": "Dallas Theological Seminary en Español", "url": "https://www.dts.edu/academics/spanish" },
+                { "@type": "ListItem", "position": 22, "name": "Southern Seminary Programa Hispano", "url": "https://hispanos.sbts.edu/" },
+                { "@type": "ListItem", "position": 23, "name": "Seminario Bíblico Salmo 119", "url": "https://salmo119.org/" }
               ]
             }
           }
@@ -160,7 +165,7 @@
             <button class="filter" type="button" data-filter="versiones" aria-pressed="false">Versiones</button>
             <button class="filter" type="button" data-filter="escuelas" aria-pressed="false">Escuelas</button>
             <button class="filter" type="button" data-filter="manuscritos" aria-pressed="false">Manuscritos</button>
-            <button class="filter" type="button" data-filter="herramientas" aria-pressed="false">Herramientas</button>
+            <button class="filter" type="button" data-filter="herramientas" aria-pressed="false">Herramientas y apps</button>
           </div>
           <label class="search-box">
             <span class="sr-only">Buscar recursos</span>
@@ -237,7 +242,7 @@
           </div>
 
           <div class="resource-grid">
-            <article class="resource-card featured featured-green" data-category="escuelas" data-search="discipulado cgv cultivados gracia verdad escuela formación bíblica iglesia">
+            <article class="resource-card featured featured-green school-lead" data-category="escuelas" data-search="discipulado cgv cultivados gracia verdad escuela formación bíblica iglesia">
               <div class="card-topline">
                 <span class="resource-icon" aria-hidden="true">CGV</span>
                 <span class="recommended">Nuestra recomendación</span>
@@ -252,7 +257,73 @@
               </a>
             </article>
 
-            <article class="resource-card" data-category="escuelas" data-search="bibleproject español videos cursos aula biblia">
+            <div class="resource-subheading" data-group-heading="seminarios">
+              <p class="eyebrow">Formación académica</p>
+              <h4>Seminarios en español</h4>
+              <p>Programas bíblicos y teológicos para distintos niveles, contextos y modalidades de estudio.</p>
+            </div>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="seminarios" data-search="seteca seminario teológico centroamericano guatemala virtual e-learning licenciatura teología ministerio">
+              <div class="card-topline"><span class="resource-icon" aria-hidden="true">ST</span></div>
+              <div class="card-body">
+                <p class="resource-type">Guatemala</p>
+                <h4>SETECA</h4>
+                <p>Seminario Teológico Centroamericano con programas bíblicos, teológicos y ministeriales desde diplomados hasta posgrados.</p>
+                <ul class="resource-meta" aria-label="Modalidades de SETECA"><li>En español</li><li>Virtual</li><li>Presencial</li></ul>
+              </div>
+              <a href="https://seteca.edu/" target="_blank" rel="noopener noreferrer">Conocer el seminario <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="seminarios" data-search="fusbc fundación universitaria seminario bíblico colombia medellín teología pregrado maestría virtual">
+              <div class="card-topline"><span class="resource-icon" aria-hidden="true">FU</span></div>
+              <div class="card-body">
+                <p class="resource-type">Colombia</p>
+                <h4>FUSBC</h4>
+                <p>Institución de educación superior con pregrado en Teología, maestrías, certificados y cursos de extensión.</p>
+                <ul class="resource-meta" aria-label="Modalidades de FUSBC"><li>En español</li><li>Virtual</li><li>Presencial</li></ul>
+              </div>
+              <a href="https://www.unisbc.edu.co/" target="_blank" rel="noopener noreferrer">Conocer el seminario <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="seminarios" data-search="dallas theological seminary dts español maestría doctorado cursos gratis teología">
+              <div class="card-topline"><span class="resource-icon" aria-hidden="true">DTS</span></div>
+              <div class="card-body">
+                <p class="resource-type">Estados Unidos y en línea</p>
+                <h4>DTS en Español</h4>
+                <p>Programas de posgrado completamente en español, además de cursos bíblicos gratuitos abiertos al público.</p>
+                <ul class="resource-meta" aria-label="Modalidades de DTS en Español"><li>En español</li><li>En línea</li><li>Posgrados</li><li>Cursos gratis</li></ul>
+              </div>
+              <a href="https://www.dts.edu/academics/spanish" target="_blank" rel="noopener noreferrer">Conocer el programa <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="seminarios" data-search="southern seminary programa hispano sbts maestría divinidad teología misiología consejería español">
+              <div class="card-topline"><span class="resource-icon" aria-hidden="true">SB</span></div>
+              <div class="card-body">
+                <p class="resource-type">Programa hispano</p>
+                <h4>Southern Seminary</h4>
+                <p>Maestrías, doctorados, diplomados y certificados impartidos en español para líderes y ministros.</p>
+                <ul class="resource-meta" aria-label="Modalidades de Southern Seminary"><li>En español</li><li>En línea</li><li>Posgrados</li></ul>
+              </div>
+              <a href="https://hispanos.sbts.edu/" target="_blank" rel="noopener noreferrer">Conocer el programa <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="seminarios" data-search="seminario bíblico salmo 119 colombia gratis virtual biblia teología sistemática predicación expositiva">
+              <div class="card-topline"><span class="resource-icon" aria-hidden="true">119</span></div>
+              <div class="card-body">
+                <p class="resource-type">Colombia</p>
+                <h4>Seminario Salmo 119</h4>
+                <p>Formación en Biblia, teología sistemática y predicación expositiva mediante programas gratuitos.</p>
+                <ul class="resource-meta" aria-label="Modalidades de Seminario Salmo 119"><li>En español</li><li>Virtual</li><li>Presencial</li><li>Gratis</li></ul>
+              </div>
+              <a href="https://salmo119.org/" target="_blank" rel="noopener noreferrer">Conocer el seminario <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <div class="resource-subheading resource-subheading-compact" data-group-heading="formacion-abierta">
+              <p class="eyebrow">Aprendizaje abierto</p>
+              <h4>Otros recursos formativos</h4>
+            </div>
+
+            <article class="resource-card" data-category="escuelas" data-resource-group="formacion-abierta" data-search="bibleproject español videos cursos aula biblia">
               <div class="card-topline"><span class="resource-icon" aria-hidden="true">BP</span></div>
               <div class="card-body">
                 <p class="resource-type">Videos y cursos</p>
@@ -262,7 +333,7 @@
               <a href="https://bibleproject.com/spanish/" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </article>
 
-            <article class="resource-card" data-category="escuelas" data-search="coalición evangelio cursos teología formación artículos español">
+            <article class="resource-card" data-category="escuelas" data-resource-group="formacion-abierta" data-search="coalición evangelio cursos teología formación artículos español">
               <div class="card-topline"><span class="resource-icon" aria-hidden="true">TGC</span></div>
               <div class="card-body">
                 <p class="resource-type">Cursos y artículos</p>
@@ -360,40 +431,40 @@
             </div>
 
             <ul class="version-list" aria-label="Versiones de la Biblia en español">
-              <li><strong>JBS</strong><span>Biblia del Jubileo</span></li>
-              <li><strong>BDO1573</strong><span>Biblia del Oso 1573</span></li>
-              <li><strong>DHH94I</strong><span>Biblia Dios Habla Hoy</span></li>
-              <li><strong>DHH94PC</strong><span>Biblia Dios Habla Hoy</span></li>
-              <li><strong>FHB-ES</strong><span>Biblia del Corazón del Padre</span></li>
-              <li><strong>RVR09</strong><span>Reina-Valera 1909</span></li>
-              <li><strong>RVR1960</strong><span>Reina-Valera 1960</span></li>
-              <li><strong>RVR95</strong><span>Reina-Valera 1995</span></li>
-              <li><strong>DHH23ST</strong><span>Dios Habla Hoy, 4.ª edición</span></li>
-              <li><strong>DHHDK</strong><span>Dios Habla Hoy DK</span></li>
-              <li><strong>DHHS94</strong><span>Dios Habla Hoy Estándar</span></li>
-              <li><strong>GlossSP</strong><span>Gloss Spanish</span></li>
-              <li><strong>LBLA</strong><span>La Biblia de las Américas</span></li>
-              <li><strong>BHTI</strong><span>Biblia Hispanoamericana</span></li>
-              <li><strong>PDT</strong><span>Palabra de Dios para Todos</span></li>
-              <li><strong>BLPH</strong><span>La Palabra, versión hispanoamericana</span></li>
-              <li><strong>LSB</strong><span>La Santa Biblia</span></li>
-              <li><strong>NVIs</strong><span>Nueva Versión Internacional Simplificada</span></li>
-              <li><strong>NBLA</strong><span>Nueva Biblia de las Américas</span></li>
-              <li><strong>NBV</strong><span>Nueva Biblia Viva</span></li>
-              <li><strong>NTV</strong><span>Nueva Traducción Viviente</span></li>
-              <li><strong>NVI</strong><span>Nueva Versión Internacional</span></li>
-              <li><strong>NTBIZ</strong><span>Nuevo Testamento según el texto bizantino</span></li>
-              <li><strong>PdDpt</strong><span>Palabra de Dios para ti</span></li>
-              <li><strong>RVA2015</strong><span>Reina-Valera Actualizada</span></li>
-              <li><strong>RVC</strong><span>Reina-Valera Contemporánea</span></li>
-              <li><strong>RVES</strong><span>Reina-Valera Antigua</span></li>
-              <li><strong>TCB</strong><span>Traducción Contemporánea de la Biblia</span></li>
-              <li><strong>TLA</strong><span>Traducción en Lenguaje Actual</span></li>
-              <li><strong>TLAI</strong><span>Traducción en Lenguaje Actual Interconfesional</span></li>
-              <li><strong>VBL</strong><span>Versión Biblia Libre</span></li>
+              <li><strong>JBS</strong><span>Biblia del Jubileo</span><small>Fuente: <a href="https://www.ransompressinternational.com/Books/biblia-del-jubileo/" target="_blank" rel="noopener noreferrer">Ransom Press International</a></small></li>
+              <li><strong>BDO1573</strong><span>Biblia del Oso 1573</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>DHH94I</strong><span>Biblia Dios Habla Hoy</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>DHH94PC</strong><span>Biblia Dios Habla Hoy</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>FHB-ES</strong><span>Biblia del Corazón del Padre</span><small>Fuente: Spirit Media Publishing</small></li>
+              <li><strong>RVR09</strong><span>Reina-Valera 1909</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>RVR1960</strong><span>Reina-Valera 1960</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>RVR95</strong><span>Reina-Valera 1995</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>DHH23ST</strong><span>Dios Habla Hoy, 4.ª edición</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>DHHDK</strong><span>Dios Habla Hoy DK</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>DHHS94</strong><span>Dios Habla Hoy Estándar</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>GlossSP</strong><span>Gloss Spanish</span><small>Fuente: <a href="https://www.wycliffe.org/" target="_blank" rel="noopener noreferrer">Wycliffe Bible Translators</a></small></li>
+              <li><strong>LBLA</strong><span>La Biblia de las Américas</span><small>Fuente: <a href="https://www.lockman.org/espanol/lbla/" target="_blank" rel="noopener noreferrer">The Lockman Foundation</a></small></li>
+              <li><strong>BHTI</strong><span>Biblia Hispanoamericana</span><small>Fuente: <a href="https://www.sociedadbiblica.org/" target="_blank" rel="noopener noreferrer">Sociedad Bíblica de España</a></small></li>
+              <li><strong>PDT</strong><span>Palabra de Dios para Todos</span><small>Fuente: <a href="https://www.bibleleague.org/" target="_blank" rel="noopener noreferrer">Bible League International</a></small></li>
+              <li><strong>BLPH</strong><span>La Palabra, versión hispanoamericana</span><small>Fuente: <a href="https://www.sociedadbiblica.org/" target="_blank" rel="noopener noreferrer">Sociedad Bíblica de España</a></small></li>
+              <li><strong>LSB</strong><span>La Santa Biblia</span><small>Fuente: <a href="https://www.tbsbibles.org/" target="_blank" rel="noopener noreferrer">Trinitarian Bible Society</a></small></li>
+              <li><strong>NVIs</strong><span>Nueva Versión Internacional Simplificada</span><small>Fuente: <a href="https://www.biblica.com/" target="_blank" rel="noopener noreferrer">Biblica</a></small></li>
+              <li><strong>NBLA</strong><span>Nueva Biblia de las Américas</span><small>Fuente: <a href="https://www.lockman.org/espanol/nbla/" target="_blank" rel="noopener noreferrer">The Lockman Foundation</a></small></li>
+              <li><strong>NBV</strong><span>Nueva Biblia Viva</span><small>Fuente: <a href="https://www.biblica.com/" target="_blank" rel="noopener noreferrer">Biblica</a></small></li>
+              <li><strong>NTV</strong><span>Nueva Traducción Viviente</span><small>Fuente: <a href="https://www.tyndale.com/sites/ntv/" target="_blank" rel="noopener noreferrer">Tyndale House Publishers</a></small></li>
+              <li><strong>NVI</strong><span>Nueva Versión Internacional</span><small>Fuente: <a href="https://www.biblica.com/" target="_blank" rel="noopener noreferrer">Biblica</a></small></li>
+              <li><strong>NTBIZ</strong><span>Nuevo Testamento según el texto bizantino</span><small>Fuente: Editorial Río Grande</small></li>
+              <li><strong>PdDpt</strong><span>Palabra de Dios para ti</span><small>Fuente: <a href="https://www.ebible.org/Scriptures/details.php?id=spapddpt" target="_blank" rel="noopener noreferrer">Asociación Bíblica Latinoamericana</a></small></li>
+              <li><strong>RVA2015</strong><span>Reina-Valera Actualizada</span><small>Fuente: Editorial Mundo Hispano</small></li>
+              <li><strong>RVC</strong><span>Reina-Valera Contemporánea</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>RVES</strong><span>Reina-Valera Antigua</span><small>Fuente: texto de dominio público</small></li>
+              <li><strong>TCB</strong><span>Traducción Contemporánea de la Biblia</span><small>Fuente: Proyecto Evangelio</small></li>
+              <li><strong>TLA</strong><span>Traducción en Lenguaje Actual</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>TLAI</strong><span>Traducción en Lenguaje Actual Interconfesional</span><small>Fuente: <a href="https://unitedbiblesocieties.org/" target="_blank" rel="noopener noreferrer">Sociedades Bíblicas Unidas</a></small></li>
+              <li><strong>VBL</strong><span>Versión Biblia Libre</span><small>Fuente: Free Bible Ministry</small></li>
             </ul>
 
-            <p class="catalog-note">Catálogo consultado en diciembre de 2026. La disponibilidad depende de los acuerdos de licencia de cada editorial.</p>
+            <p class="catalog-note">Catálogo consultado en diciembre de 2026. Cada fuente identifica al editor, traductor o custodio del texto; el catálogo de lectura puede variar según sus acuerdos de licencia.</p>
           </article>
         </div>
 
@@ -401,8 +472,8 @@
           <div class="category-title">
             <span class="category-number">05</span>
             <div>
-              <h3>Herramientas</h3>
-              <p>Software y recursos para comparar textos, investigar palabras y profundizar en cada pasaje.</p>
+              <h3>Herramientas y aplicaciones</h3>
+              <p>Recursos web y software para comparar textos, investigar palabras y profundizar en cada pasaje.</p>
             </div>
           </div>
 
@@ -416,6 +487,9 @@
                 <p class="resource-type">Software de estudio</p>
                 <h4>e-Sword</h4>
                 <p>Aplicación de estudio bíblico con Biblias, comentarios, diccionarios, búsquedas Strong, comparación de versiones y editor de notas.</p>
+                <ul class="resource-meta" aria-label="Disponibilidad de e-Sword">
+                  <li>Windows</li><li>macOS</li><li>iOS</li><li>Android</li><li>Gratis en PC</li>
+                </ul>
               </div>
               <a href="https://www.e-sword.net/" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio oficial de e-Sword (se abre en una pestaña nueva)">
                 Visitar sitio oficial <span aria-hidden="true">↗</span>
@@ -428,6 +502,9 @@
                 <p class="resource-type">Idiomas originales</p>
                 <h4>STEP Bible</h4>
                 <p>Herramientas gratuitas para explorar palabras y textos en hebreo y griego, desarrolladas por Tyndale House.</p>
+                <ul class="resource-meta" aria-label="Disponibilidad de STEP Bible">
+                  <li>Web</li><li>Descargable</li><li>Gratis</li>
+                </ul>
               </div>
               <a href="https://www.stepbible.org" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </article>
@@ -438,6 +515,9 @@
                 <p class="resource-type">Biblioteca y análisis</p>
                 <h4>Logos</h4>
                 <p>Plataforma de estudio con bibliotecas, búsquedas avanzadas, idiomas originales y herramientas para preparar estudios y sermones.</p>
+                <ul class="resource-meta" aria-label="Disponibilidad de Logos">
+                  <li>Web</li><li>Windows</li><li>macOS</li><li>iOS</li><li>Android</li><li>Gratis + planes</li>
+                </ul>
               </div>
               <a href="https://es.logos.com/" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </article>
@@ -448,6 +528,9 @@
                 <p class="resource-type">Comparación de textos</p>
                 <h4>Biblia Paralela</h4>
                 <p>Consulta pasajes en paralelo y accede desde el español a concordancias, referencias y herramientas de idiomas originales.</p>
+                <ul class="resource-meta" aria-label="Disponibilidad de Biblia Paralela">
+                  <li>Web</li><li>Gratis</li>
+                </ul>
               </div>
               <a href="https://bibliaparalela.com/" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </article>
@@ -458,6 +541,9 @@
                 <p class="resource-type">Referencias en español</p>
                 <h4>Biblia Todo</h4>
                 <p>Diccionario bíblico, concordancia, mapas, versiones y recursos temáticos reunidos en una plataforma en español.</p>
+                <ul class="resource-meta" aria-label="Disponibilidad de Biblia Todo">
+                  <li>Web</li><li>Gratis</li><li>En español</li>
+                </ul>
               </div>
               <a href="https://www.bibliatodo.com/" target="_blank" rel="noopener noreferrer">Visitar sitio <span aria-hidden="true">↗</span></a>
             </article>
